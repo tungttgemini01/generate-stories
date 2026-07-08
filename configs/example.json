@@ -1,0 +1,10 @@
+{
+  "title": "Dai Dao Truong Sinh",
+  "genre": "tien-hiep",
+  "premise": "Mot thieu nien tu son thon nhat duoc ngoc bai co, bi cuon vao an cuu tong mon va bi mat ve thien dao.",
+  "chapters": 1000,
+  "chapter_range": "900-1100",
+  "provider": "gemini",
+  "model": "gemini-2.5-pro",
+  "output": "output"
+}
